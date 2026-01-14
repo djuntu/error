@@ -1,0 +1,20 @@
+-- error.spec.lua
+return function()
+	local Error = require(script.Parent)
+
+	describe("call", function()
+		it("should throw an error if no config is provided", function()
+			expect(Error(nil)).to.throw()
+		end)
+		it("should throw an error if the type is not a table", function()
+			expect(Error("{}")).to.throw()
+		end)
+		it("should expect a source within the table", function()
+			expect(Error({ NoSource = true })).to.throw()
+		end)
+		it("should throw if the source is not valid", function()
+			expect(Error({ Source = "invalid" })).to.throw()
+			expect(Error({ Source = "Server" })).to.be.ok()
+		end)
+	end)
+end

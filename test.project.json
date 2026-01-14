@@ -1,0 +1,24 @@
+{
+	"name": "error-test",
+	"tree": {
+		"$className": "DataModel",
+		"ReplicatedStorage": {
+			"$className": "ReplicatedStorage",
+			"Lib": {
+				"$path": "lib"
+			}
+		},
+		"TestService": {
+			"$className": "TestService",
+			"$properties": {
+				"ExecuteWithStudioRun": true
+			},
+			"TestEZ": {
+				"$path": "modules/testez/src"
+			},
+			"run": {
+				"$path": "runTests.server.lua"
+			}
+		}
+	}
+}

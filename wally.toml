@@ -1,0 +1,10 @@
+[package]
+name = "djuntu/error"
+description = "Object-like error to encourage stronger and more insightful error logging."
+license = "MIT"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+include = ["lib", "default.project.json", "LICENSE"]
+
+[dependencies]

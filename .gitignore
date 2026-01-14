@@ -1,0 +1,14 @@
+# Project place file
+/error.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+sourcemap.json
+
+build
+roblox.toml
+.vscode
+/luacov.*.out
+default.project.json
